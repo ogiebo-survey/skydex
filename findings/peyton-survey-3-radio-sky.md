@@ -110,7 +110,7 @@ reproduce:
     label: The program behind the graph (it needs the programs in the repository)
   - path: findings/code/peyton-survey-3-radio-sky/README.md
     label: What the files and columns mean
-  repo: https://github.com/ogienet/peyton-survey/tree/9129e69b3af698402a8e3d667f2fa287cf6ab912/data_release_3
+  repo: https://github.com/ogienet/peyton-survey/tree/2042833467e83b71e238c2c75a178a1b201def0a/data_release_3
   data_inputs: 'Public archives: LoTSS DR3 maps and source list, GLEAM, WENSS, NVSS, TGSS and RACS maps, and the Northern Sky Narrowband Survey DR0.2. The paper and the repository list every step.'
 credit:
   observed_by: LOFAR surveys collaboration (LoTSS DR3, Shimwell et al. 2026); Murchison Widefield Array (GLEAM); Westerbork (WENSS); VLA (NVSS); GMRT (TGSS); ASKAP (RACS); Stefan Ziegenbalg (NSNS)
@@ -134,7 +134,7 @@ known_check:
   - 'SIMBAD, within 5 arcsec of each of the 37 positions (December 26, through its copy at Harvard)'
   - 'Not checked: SIMBAD farther out than that, larger files on Zenodo, and the table of Lao et al. (2026). By its limits, that list of giant radio sources could hold 13 of the finds'
   result: 'For 29 of the 37 no earlier report of the light described here was found, though some of their galaxies are in radio catalogs. Others had listed three odd shapes: Horton et al. (2025) list Peyton-R9, R15 and R29 (NGC 4335) as C-shaped, and Lao et al. (2025) list R15 as a bent tail. Five more were known before in other light or in part: the Silk Nebula (SWONS, 2023), G159.6+7.3 (Fesen and Milisavljevic, 2010), G70.0-21.5 (Fesen et al., 2015), a filament beside G190.4+12.5 (B. Falls; Fesen et al., 2026), and the inner part of Peyton-R33 (Proctor, 2016). What is new in those five is their radio light, or its faint outer part. On Zenodo, Peyton-R9, R15, R23 and R29 are in a list of ordinary radio galaxies (Wong et al., 2025), which says nothing of their shapes. The catalog says for each find what others had listed.'
-reported_to: alphaXiv, 2026-12-24 (paper, version 6 of 2026-12-26, not peer reviewed)
+reported_to: alphaXiv, 2026-12-24 (paper, version 7 of 2026-12-27, not peer reviewed)
 ---
 
 ## Plain-language summary
@@ -159,3 +159,4 @@ UGC 3911 shows no clear radio core, so it is the likely home of the lobes and no
 - 2026-12-25 (paper version 4, data release version 1.3): We have now searched Zenodo as far as its smaller files go. Nobody there describes one of the shapes or wide glows. The catalog names the LOFAR team's glow map (Stuardi et al. 2026) at Peyton-R30 to R37, which come from it, and Capetti et al. (2022) at Peyton-R29. No measurement changed.
 - 2026-12-26 (paper version 5, data release version 1.4): We had written that SIMBAD has been down since December 20. We cannot support that date. It did not answer when we asked on December 25. The largest lists of giant radio galaxies hardly cover the eight wide glows, so it says little that they are missing there. We have now also compared the finds with the 21 supernova remnants that Green's list of 2024 added, and none of the finds lies near one of them. No measurement changed.
 - 2026-12-26 (paper version 6, data release version 1.5): The Canadian survey at 408 MHz gives two finds in our galaxy one more weak hint each, Peyton-R3 at 1.7σ and Peyton-R7 at 2.1σ. That could still be chance, and their grades stay. SIMBAD has answered now, but only about what lies within 5 arcsec of our 37 positions. It names no earlier finder whom we had not credited, and it says hardly anything about the wide shapes. No other measurement changed.
+- 2026-12-27 (paper version 7, data release version 1.6): The light of the 22 odd shapes (Peyton-R8 to R29) is measured anew at both frequencies, because we had missed part of it. The map of NVSS at 1.4 GHz is less sharp than LOFAR's, and some of the light lies outside the outlines that we had drawn on LOFAR's map. For the 16 shapes that NVSS shows, the old values were 2 to 37 percent too low. LOFAR's own light was too low for most of them as well, for Peyton-R19 by a quarter. The spectral index says how fast the light fades toward high frequencies. For 14 of the 16 it fades more slowly than we had said, by up to 0.21 in the index. NVSS gives no more than a hint of Peyton-R10 and R12, so for these two we can only say how fast the light fades at least, and we no longer say that R12 fades fast. No find, no grade and no size changed.
