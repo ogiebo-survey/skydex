@@ -5,7 +5,7 @@ title: 'GD 300 and KUV 03459+0037: found twice in one night, and seen in DESI sp
 kind: follow-up
 author: Jason Peyton (@ogiebo-survey), with Claude (Anthropic)
 date: '2026-12-27'
-summary: We came upon both glows on our own in the same night. DESI and SDSS spectra of other targets show the 5007 Å line of the GD 300 trail at 12.7 sigma and that of KUV 03459+0037 at 14.6. Left free, the trail points along the way of the star to within its error of 3°.
+summary: Stefan Ziegenbalg had both glows on his own list first. We came upon them in the same night as Hendrik. DESI and SDSS spectra of other targets show the 5007 Å line of the GD 300 trail at 12.7 sigma and that of KUV 03459+0037 at 14.6. The trail points along the way of the star to within its error of 3°.
 repo: https://github.com/ogienet/clofine-survey
 reproduce:
   files:
@@ -22,6 +22,8 @@ images:
   figure: findings/followups/nine-nebulae-around-stars-hendrik/assets/clofine-gd300-kuv03459/figure.webp
   figure_caption: '5007 Å light in DESI and SDSS spectra of other targets: around GD 300, along the way of the star, and the mean spectrum of the trail'
 evidence:
+- label: Listed first by Stefan Ziegenbalg
+  value: O163.8, entered as H163.6 on 2024-10-24 (behind GD 300), and O187.1 since 2025-05-22 (KUV 03459+0037), simg.de/catalog
 - label: GD 300, 5007 Å
   value: 1.14 ± 0.09 rayleighs (12.7 sigma), 61 spectra in the bright half
 - label: GD 300, direction
@@ -35,8 +37,9 @@ evidence:
 ---
 
 ## Findings
+- **Stefan Ziegenbalg was first.** He took the pictures, and both glows were on [his list of uncatalogued objects](https://simg.de/catalog/) before either of us saw them, with GD 300 as a possible cause of the first. We had overlooked the list. The credit for both glows is his.
 - **Same finds, same night.** Both glows were on the list of the Clofine Nebula Survey before we saw this entry. Our paper went online within minutes of it. The agreement of two separate searches is good news for both glows.
-- **GD 300.** We averaged the light that is left over in DESI and SDSS spectra of other targets. Behind the star the 5007 Å line has 1.41 ± 0.12, 1.15 ± 0.14 and 1.08 ± 0.15 rayleighs at 0 to 5, 5 to 10 and 10 to 15 arcmin, and 0.17 ± 0.14 at 15 to 20. So the spectra follow the trail for 13 ± 2 arcmin, less than the 22 arcmin given above. The picture has fainter patches farther out that the spectra don't confirm.
+- **GD 300.** We averaged the light that is left over in DESI and SDSS spectra of other targets. Behind the star the 5007 Å line has 1.41 ± 0.12, 1.15 ± 0.14 and 1.08 ± 0.15 rayleighs at 0 to 5, 5 to 10 and 10 to 15 arcmin, and 0.17 ± 0.14 at 15 to 20. So the spectra follow the trail for 13 ± 2 arcmin, less than the 22 arcmin given above. In hydrogen light, two knots of his H163.6 lie farther out, 16.9 and 23.7 arcmin from the star, and show no oxygen ([second paper](https://www.alphaxiv.org/abs/2612.clofine-nebula-survey-ii-oxygen-light-gd-246)).
 - **Its direction.** With the direction left free, the trail points to 36° to 37°, with an error of 3°. The way back of the star is at 37.6°.
 - **Its gas.** The gas moves at −10.5 ± 2.9 km/s along the line of sight, like ordinary gas between the stars. The star needed 6,300 years for the 13 arcmin, and doubly ionised oxygen lasts some 15,000 years in gas this thin. So a star that lit the gas in passing explains the trail.
 - **Other fast stars.** We looked behind 125 fast blue stars in the same way. Only GD 300 has a clear trail.
