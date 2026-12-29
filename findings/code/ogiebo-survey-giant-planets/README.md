@@ -6,4 +6,4 @@
 - `depth_ppm` is the depth on the star itself, corrected for the light of its neighbors.
 - `companion_mass_upper_3sigma_mjup`: 3 sigma upper limit on the mass, from tides on the star and stacked Gaia spectra.
 - `axis_ratio_at_1_mjup`: how stretched the planet would be if it had 1 Jupiter mass. It is a prediction, not a measurement.
-- `planet_odds_pct` and `planet_odds_cautious_pct` rest on assumed rates of planets, brown dwarfs and pairs of stars. They use the final companion masses, with the Gaia spectra raised by 0.59 of their error, the offset over all 114 candidates of the survey.
+- `planet_odds_pct` and `planet_odds_cautious_pct` rest on assumed rates of planets, brown dwarfs and pairs of stars. They use the final companion masses, with the corrected values from the Gaia spectra raised by 0.29 of their error, the offset that is left over all 150 candidates of the survey. For Ogiebo-41 the odds use all its TESS sectors, put on one scale; the usual program would keep only one and give 95% and 37%.

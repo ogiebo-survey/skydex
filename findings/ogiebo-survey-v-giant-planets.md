@@ -67,7 +67,7 @@ identifiers:
 summary_rows:
 - label: lead object
   value: Ogiebo-90 · 1.20 ± 0.08 R♃ · P = 3.15102 d
-  dim: 5,771 K star, 1,349 pc · dip 0.64% · 10.1σ on the star itself in Gaia and ZTF · below about 47 M♃ (3σ, from tides on the star and Gaia spectra)
+  dim: 5,771 K star, 1,349 pc · dip 0.64% · 10.1σ on the star itself in Gaia and ZTF · below about 50 M♃ (3σ, from tides on the star and Gaia spectra)
 - label: sample
   value: 33 candidates · 0.69 to 1.99 R♃ · 2.25 to 7.51 d
   dim: 27 solid, 6 weak · Tmag 13.5 to 15.0 · 346 to 1,975 pc
@@ -195,11 +195,12 @@ Known hot Jupiters are most common at years of about three to five days. The fir
 A box search of the TGLC light curves came first (sectors 14 to 26, 42 and 46). Every signal had to return in other TESS sectors, show up on the star itself in Gaia DR4 and ZTF brightness histories, and pass fixed tests on odd and even dips, second eclipses, color, shape, tides and Gaia spectra. Two more rounds of checks with separate code followed.
 
 ## Results
-33 candidates remain, with radii of 0.69 to 1.99 Jupiters and periods of 2.25 to 7.51 days. The lead object, Ogiebo-90, is a 1.20 Jupiter-radius companion on a 3.15-day orbit, timed in 30 TESS sectors. Tides on its star and stacked Gaia spectra limit it to about 47 Jupiter masses (3σ). For 10 of the 33 these data exclude a star as the companion, if it circles the star we see. The full table is in [candidates.csv](findings/code/ogiebo-survey-v-giant-planets/candidates.csv).
+33 candidates remain, with radii of 0.69 to 1.99 Jupiters and periods of 2.25 to 7.51 days. The lead object, Ogiebo-90, is a 1.20 Jupiter-radius companion on a 3.15-day orbit, timed in 30 TESS sectors. Tides on its star and stacked Gaia spectra limit it to about 50 Jupiter masses (3σ). For 10 of the 33 these data exclude a star as the companion, if it circles the star we see. The full table is in [candidates.csv](findings/code/ogiebo-survey-v-giant-planets/candidates.csv).
 
 ## Discussion
 These are candidates. No professional astronomer has reviewed them, none has a measured mass, and we expect that about five of the 33 are something else, perhaps more. For the six weak ones, a pair of eclipsing stars hidden in the light could also explain the dip. Two or three spectra per star, taken at opposite points of the orbit, would expose a star or a brown dwarf. In a test on 203 listed planets and candidates the search found 170, and 93 passed the cuts on the light curves, so the list is far from complete. The method, all tests and the signals we set aside are in the [paper](https://www.alphaxiv.org/abs/2612.ogiebo-survey-v-33-giant-planet-candidates).
 
 ## Corrections
+- 2026-12-29: the companion masses from the Gaia spectra, and with them the mass limits and planet odds, are corrected. Avi Agola (@Phytonking), working with Claude, [found](https://skydex.org/ogiebo-survey-giant-planets) that our code read every velocity swing 1.5 km/s too low, half a step of its grid. Most planet odds change by less than 1 point. The limit of the lead object, Ogiebo-90, rises from 47 to 50 Jupiter masses. No candidate was added or dropped.
 - 2026-12-26: the planet odds are worked out again with the final companion masses, corrected for an offset of the Gaia spectra. Before, they had used rougher masses from an earlier step. Most of them are lower than before. No candidate was added or dropped, and no measurement has changed.
 - 2026-12-26: first posted.
